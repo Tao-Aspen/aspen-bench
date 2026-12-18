@@ -1,6 +1,6 @@
 # Aspen Bench
 
-Ten project-scale coding tasks are registered. The first three are implemented with full historical AspenAI repositories, human-style task prompts, private merged references, and weighted evaluator rubrics. Tasks 4-10 are reserved and cannot be run yet.
+This repo contains 10 coding task definitions intended to help evaluate the performance of different coding agents on our codebase. The first three are implemented with full historical AspenAI repositories, human-style task prompts, private merged references, and weighted evaluator rubrics. Tasks 4-10 are unimplemented and cannot be run yet.
 
 The runner uses Python 3.12+ and Git, with no Python package dependencies. Candidate and evaluator model integrations are supplied as commands. An optional pinned Claude Agent SDK adapter is included; live model calls happen only when you explicitly invoke it or its smoke check.
 
